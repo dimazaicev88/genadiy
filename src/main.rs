@@ -1,6 +1,5 @@
 use std::fs;
-
-pub mod schema;
+use genadiy::schema;
 
 fn main() {
     let content =
